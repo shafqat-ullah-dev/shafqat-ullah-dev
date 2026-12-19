@@ -8,7 +8,7 @@
 # Shafqat Ullah
 ### Software Engineer Android · Compose Multiplatform · Kotlin
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00FF9C?style=flat-square&logo=vercel&logoColor=black)](https://shafqat-ullah-haider.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00FF9C?style=flat-square&logo=vercel&logoColor=black)](https://shafqatullah.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shafqatullah193-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shafqatullah193/)
 [![Email](https://img.shields.io/badge/Email-shafqatullah163@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shafqatullah163@gmail.com)
 [![Location](https://img.shields.io/badge/Islamabad-Pakistan-00FF9C?style=flat-square&logo=googlemaps&logoColor=white)](#)
